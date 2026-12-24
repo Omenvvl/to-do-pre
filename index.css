@@ -8,6 +8,7 @@
 @import url(./blocks/to-do/__form/to-do__form.css);
 @import url(./blocks/to-do/__input/to-do__input.css);
 @import url(./blocks/to-do/__submit/to-do__submit.css);
+@import url(./blocks/to-do/__restore/to-do__restore.css);
 @import url(./blocks/to-do/__list/to-do__list.css);
 @import url(./blocks/to-do/__item/to-do__item.css);
 @import url(./blocks/to-do/__item-text/to-do__item-text.css);

@@ -1,0 +1,22 @@
+.to-do__restore {
+  align-self: flex-end;
+  margin-block-start: 7px;
+  padding: 8px 0;
+  border: none;
+  background-color: transparent;
+  color: #fff;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 20px;
+  cursor: pointer;
+}
+
+.to-do__restore:hover:enabled {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.to-do__restore:disabled {
+  color: #898989;
+  cursor: default;
+}
